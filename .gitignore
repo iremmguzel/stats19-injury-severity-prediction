@@ -1,0 +1,20 @@
+# Raw and derived data are not part of the repository (see DATA_LICENSE.md). The leading slash limits the
+# rule to the top-level folder, so that the src/data/ package is kept.
+/data/
+*.parquet
+
+# Outputs of new runs and trained models (the recorded results are in results/)
+/runs/
+*.joblib
+
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+~$*

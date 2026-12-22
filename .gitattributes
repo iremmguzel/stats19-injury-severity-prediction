@@ -1,0 +1,5 @@
+# Keep every file byte for byte: no line-ending conversion on commit or checkout.
+# integrity/release_integrity.json records the SHA-256 of code files, and the 2026 final-test
+# checks compare the checked-out bytes with it; a conversion such as core.autocrlf on Windows
+# would change those bytes. Code and config files use LF line endings.
+* -text
