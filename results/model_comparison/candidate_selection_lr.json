@@ -1,0 +1,60 @@
+{
+ "family": "lr",
+ "rule": "simplicity rule: the simplest candidate whose AP is not clearly lower than the highest AP (paired collision-cluster bootstrap; a candidate is kept when the 95% percentile interval of AP(highest) - AP(candidate) contains 0); a practical preference rule, not a test of equivalence",
+ "evaluation": {
+  "split": "val",
+  "cohort": "concordant_ibrs",
+  "n": 101193,
+  "pos_rate": 0.2202622711057089,
+  "n_collisions": 79731
+ },
+ "bootstrap": {
+  "B": 1000,
+  "seed": 20261128,
+  "production_mode": true
+ },
+ "best_ap": "lr_baseline",
+ "selected": "lr_baseline",
+ "table": [
+  {
+   "id": "lr_C1e-5",
+   "simplicity_rank": 1,
+   "order": 1,
+   "ap": 0.35583896629532946,
+   "delta": 0.04557494567020143,
+   "lo": 0.04134784278097769,
+   "hi": 0.05012229538556645,
+   "in_S": false
+  },
+  {
+   "id": "lr_C1e-4",
+   "simplicity_rank": 2,
+   "order": 2,
+   "ap": 0.3823498469711256,
+   "delta": 0.019064064994405272,
+   "lo": 0.016128965707666164,
+   "hi": 0.022116517998956916,
+   "in_S": false
+  },
+  {
+   "id": "lr_C1e-3",
+   "simplicity_rank": 3,
+   "order": 3,
+   "ap": 0.3951931179142202,
+   "delta": 0.006220794051310707,
+   "lo": 0.0045702435681626115,
+   "hi": 0.007859139183170553,
+   "in_S": false
+  },
+  {
+   "id": "lr_baseline",
+   "simplicity_rank": 4,
+   "order": 4,
+   "ap": 0.4014139119655309,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "in_S": true
+  }
+ ]
+}

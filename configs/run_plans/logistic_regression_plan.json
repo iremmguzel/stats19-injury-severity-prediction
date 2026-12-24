@@ -1,0 +1,24 @@
+{
+ "description": "Run plan for the four logistic regression candidates of E1, in simplicity order (C = 1e-5, 1e-4, 1e-3, 1). A real run requires the analysis table whose SHA-256 equals data_sha256. Candidate selection is a separate step (simplicity rule on the validation AP); this plan does not select.",
+ "data": "data/processed/analytic/analytic_table_dev.parquet",
+ "data_sha256": "98127fe6a71c54fc0affb38cb7573b33fe00a8a3661a208f7dfb9c370cb714e2",
+ "output_dir": "runs/e1_logistic_regression",
+ "configs": [
+  "configs/e1_model_comparison/E1_lr_C1e-5.json",
+  "configs/e1_model_comparison/E1_lr_C1e-4.json",
+  "configs/e1_model_comparison/E1_lr_C1e-3.json",
+  "configs/e1_model_comparison/E1_lr_baseline.json"
+ ],
+ "fallback_rule": {
+  "triggers": {
+   "memory_error": "MemoryError in the first attempt",
+   "numerical_error": "numpy LinAlgError or FloatingPointError in the first attempt",
+   "non_convergence": "the first attempt finished but convergence_record reports converged = false (a non-convergence warning or n_iter = max_iter)"
+  },
+  "not_triggers": "validation AP (performance is never a technical reason); scikit-learn's internal switch from newton-cholesky to lbfgs on its own (recorded, does not open a fallback run)",
+  "fallback_run": "same config plus technical_fallback {solver: lbfgs, reason}; experiment_id gets the suffix '__fallback_lbfgs'; C and all other settings unchanged",
+  "fit_count": "the first attempt is the candidate's fit; a fallback run is an additional attempt, written as a separate row to the run log and, if the runner reaches its recording step, to runs.csv (an attempt stopped by a technical error before that step appears in the run log only)",
+  "reporting": "if a fallback run exists, the candidate's result is reported from the fallback run only; the first attempt and its reason stay in the log",
+  "if_fallback_fails": "no second fallback run; the summary reports 'attention' and no result is reported for that candidate"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "n_rows": 20000,
+ "sample_hash": "bcbd75ffba96f65870ddc30c9b7c9a4a3ea258ee195e83ee5071e5b3e423813c",
+ "R": 5,
+ "models": {
+  "hard": {
+   "experiment_id": "E2_hgb_S2",
+   "model_sha256": "65cd56062e1a5f32e2b55287b896e39a007805475b3d67b0dc6f9c657ea74d78"
+  },
+  "soft": {
+   "experiment_id": "E4_hgb_S2_soft",
+   "model_sha256": "9594383b025c77ccf428816844099e28889028d151196ebd1a2dfe7b0fe7f243"
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "label": "E4_main",
+ "eval_split": "test_2026",
+ "population": "concordant_ibrs",
+ "n_eval": 58740,
+ "n_collisions": 46706,
+ "pos_rate": 0.23304392236976507,
+ "experiment_ids": {
+  "hard": "E2_hgb_S2",
+  "soft": "E4_hgb_S2_soft"
+ },
+ "bootstrap": {
+  "B": 1000,
+  "seed": 20261128,
+  "k": 46706
+ },
+ "bootstrap_regenerated_equal": true,
+ "calibration": {
+  "hard_platt": {
+   "method": "platt",
+   "a": 0.10773173684976434,
+   "b": 0.971138514266385,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  },
+  "soft_platt": {
+   "method": "platt",
+   "a": 0.017082470232729,
+   "b": 0.9569165860201402,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  },
+  "hard_intercept": {
+   "method": "intercept",
+   "a": 0.1425855953980675,
+   "b": 1.0,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  }
+ },
+ "period_status": "2026-H1: final temporal test; not used for any selection",
+ "evidence_note": "primary E4 evidence period; the SOFT probabilities come from a model fitted on 2004-2025 data (DfT written confirmation)",
+ "leakage_tag": "conditional in the original analysis until DfT confirmed that its adjustment model contains no 2026 data; DfT later confirmed in writing that the model was fitted on 2004-2025 data",
+ "pair_note": "Main E4 pair: HARD = the selected missing-data experiment run (E2_hgb_S2, reused), SOFT = training on the DfT severity adjustment probability"
+}

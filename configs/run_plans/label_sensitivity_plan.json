@@ -1,0 +1,21 @@
+{
+ "description": "E4 run plan (src/label_sensitivity/run.py). E4 uses missing-data strategy S2: HARD = the reused run E2_hgb_S2, SOFT = E4_hgb_S2_soft (same configuration, target y_soft), Met-excluded pair = E4C_hgb_S2_hard / E4C_hgb_S2_soft (Met removed from the training rows only). Run once with --acceptance-check --make-bootstrap: the pre-run criteria are checked first, then every cell is run.",
+ "label": "E4",
+ "canonical": "data/processed/label_sensitivity/e4_canonical_populations.parquet",
+ "bootstrap_dir": "runs/e4/bootstrap",
+ "out_dir": "runs/e4/run",
+ "pairs": {
+  "main": {
+   "hard_dev": "runs/e2_e3_missing_data_and_balancing/preds/E2_hgb_S2.csv",
+   "soft_dev": "runs/e4_soft/preds/E4_hgb_S2_soft.csv",
+   "hard_manifest": "runs/e2_e3_missing_data_and_balancing/manifests/E2_hgb_S2.json",
+   "soft_manifest": "runs/e4_soft/manifests/E4_hgb_S2_soft.json"
+  },
+  "met_excluded": {
+   "hard_dev": "runs/e4_met_excluded/preds/E4C_hgb_S2_hard.csv",
+   "soft_dev": "runs/e4_met_excluded/preds/E4C_hgb_S2_soft.csv",
+   "hard_manifest": "runs/e4_met_excluded/manifests/E4C_hgb_S2_hard.json",
+   "soft_manifest": "runs/e4_met_excluded/manifests/E4C_hgb_S2_soft.json"
+  }
+ }
+}

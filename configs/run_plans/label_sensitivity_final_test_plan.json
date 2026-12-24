@@ -1,0 +1,17 @@
+{
+ "integrity_record": "integrity/release_integrity.json",
+ "run_root": "runs/reproduction_2026",
+ "out_dir": "runs/e4/test_2026",
+ "pairs": {
+  "main": {
+   "hard_dev": "runs/e2_e3_missing_data_and_balancing/preds/E2_hgb_S2.csv",
+   "soft_dev": "runs/e4_soft/preds/E4_hgb_S2_soft.csv",
+   "final_runs": {"hard": "runs/final_test", "soft": "runs/final_test"}
+  },
+  "met_excluded": {
+   "hard_dev": "runs/e4_met_excluded/preds/E4C_hgb_S2_hard.csv",
+   "soft_dev": "runs/e4_met_excluded/preds/E4C_hgb_S2_soft.csv",
+   "final_runs": {"hard": "runs/final_test", "soft": "runs/final_test"}
+  }
+ }
+}

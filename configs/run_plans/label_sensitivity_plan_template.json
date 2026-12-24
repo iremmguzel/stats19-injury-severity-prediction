@@ -1,0 +1,22 @@
+{
+ "status": "template",
+ "description": "Template of the E4 run plan (src/label_sensitivity/run.py), built from configs/run_plans/label_sensitivity_plan.json. Replace every <...> path with the prediction file and runner manifest of the run in that role, remove the `status` field and save the file as a run plan. HARD = the reused missing-data run, SOFT = the same configuration with target y_soft; the Met-excluded pair uses the same two configurations trained without the Metropolitan Police training rows. pairs.main is required for a run; the Met-excluded pair is required for acceptance. Without `cells` the default cells run (2026 is never part of this plan). Run once with --acceptance-check --make-bootstrap: the pre-run criteria are checked first, then every cell is run.",
+ "label": "E4",
+ "canonical": "data/processed/label_sensitivity/e4_canonical_populations.parquet",
+ "bootstrap_dir": "runs/e4/bootstrap",
+ "out_dir": "runs/e4/run",
+ "pairs": {
+  "main": {
+   "hard_dev": "runs/<HARD run>/preds/<experiment_id>.csv",
+   "soft_dev": "runs/<SOFT run>/preds/<experiment_id>.csv",
+   "hard_manifest": "runs/<HARD run>/manifests/<experiment_id>.json",
+   "soft_manifest": "runs/<SOFT run>/manifests/<experiment_id>.json"
+  },
+  "met_excluded": {
+   "hard_dev": "runs/<Met-excluded HARD run>/preds/<experiment_id>.csv",
+   "soft_dev": "runs/<Met-excluded SOFT run>/preds/<experiment_id>.csv",
+   "hard_manifest": "runs/<Met-excluded HARD run>/manifests/<experiment_id>.json",
+   "soft_manifest": "runs/<Met-excluded SOFT run>/manifests/<experiment_id>.json"
+  }
+ }
+}

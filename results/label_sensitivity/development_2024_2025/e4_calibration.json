@@ -1,0 +1,53 @@
+{
+ "note": "Calibration parameters of each arm, fitted only on 2024 validation concordant_ibrs (y_raw) and applied unchanged to every evaluation cell.",
+ "parameters": {
+  "E2_hgb_S2/hard_platt": {
+   "experiment_id": "E2_hgb_S2",
+   "calibration": "hard_platt",
+   "a": 0.10773173684976434,
+   "b": 0.971138514266385,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  },
+  "E4_hgb_S2_soft/soft_platt": {
+   "experiment_id": "E4_hgb_S2_soft",
+   "calibration": "soft_platt",
+   "a": 0.017082470232729,
+   "b": 0.9569165860201402,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  },
+  "E2_hgb_S2/hard_intercept": {
+   "experiment_id": "E2_hgb_S2",
+   "calibration": "hard_intercept",
+   "a": 0.1425855953980675,
+   "b": 1.0,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  },
+  "E4C_hgb_S2_hard/hard_platt": {
+   "experiment_id": "E4C_hgb_S2_hard",
+   "calibration": "hard_platt",
+   "a": 0.035714909638399975,
+   "b": 0.9893518377397498,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  },
+  "E4C_hgb_S2_soft/soft_platt": {
+   "experiment_id": "E4C_hgb_S2_soft",
+   "calibration": "soft_platt",
+   "a": -0.08364367919392783,
+   "b": 0.9799353806156669,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  },
+  "E4C_hgb_S2_hard/hard_intercept": {
+   "experiment_id": "E4C_hgb_S2_hard",
+   "calibration": "hard_intercept",
+   "a": 0.04787046237687069,
+   "b": 1.0,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  }
+ }
+}

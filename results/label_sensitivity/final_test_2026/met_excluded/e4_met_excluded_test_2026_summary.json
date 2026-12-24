@@ -1,0 +1,45 @@
+{
+ "label": "E4_met_excluded",
+ "eval_split": "test_2026",
+ "population": "concordant_ibrs",
+ "n_eval": 58740,
+ "n_collisions": 46706,
+ "pos_rate": 0.23304392236976507,
+ "experiment_ids": {
+  "hard": "E4C_hgb_S2_hard",
+  "soft": "E4C_hgb_S2_soft"
+ },
+ "bootstrap": {
+  "B": 1000,
+  "seed": 20261128,
+  "k": 46706
+ },
+ "bootstrap_regenerated_equal": true,
+ "calibration": {
+  "hard_platt": {
+   "method": "platt",
+   "a": 0.035714909638399975,
+   "b": 0.9893518377397498,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  },
+  "soft_platt": {
+   "method": "platt",
+   "a": -0.08364367919392783,
+   "b": 0.9799353806156669,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  },
+  "hard_intercept": {
+   "method": "intercept",
+   "a": 0.04787046237687069,
+   "b": 1.0,
+   "n": 101193,
+   "fit_population": "val/concordant_ibrs/y_raw"
+  }
+ },
+ "period_status": "2026-H1: final temporal test; not used for any selection",
+ "evidence_note": "primary E4 evidence period; the SOFT probabilities come from a model fitted on 2004-2025 data (DfT written confirmation)",
+ "leakage_tag": "conditional in the original analysis until DfT confirmed that its adjustment model contains no 2026 data; DfT later confirmed in writing that the model was fitted on 2004-2025 data",
+ "pair_note": "Met-excluded sensitivity: both arms trained without Metropolitan Police training rows; evaluation population all concordant_ibrs rows"
+}
