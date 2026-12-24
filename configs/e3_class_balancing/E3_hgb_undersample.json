@@ -1,0 +1,8 @@
+{
+ "experiment_id": "E3_hgb_undersample",
+ "family": "hgb",
+ "candidate_id": "hgb_lr005_l31",
+ "strategy": "S0",
+ "target": "y_raw",
+ "sampling": "undersample"
+}
