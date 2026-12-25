@@ -1,0 +1,110 @@
+{
+ "best_ap": "hgb_lr005_l31",
+ "selected": "hgb_lr005_l31",
+ "rows": [
+  {
+   "candidate": "hgb_lr005_l15",
+   "simplicity_rank": 1,
+   "params": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "max_iter": 300
+   },
+   "val_AP": 0.4309,
+   "dAP_vs_best": 0.004,
+   "interval": [
+    0.0029,
+    0.0053
+   ],
+   "in_S": false,
+   "val_Brier": 0.153,
+   "F1": 0.4605,
+   "precision": 0.3556,
+   "recall": 0.653,
+   "accuracy": 0.6629,
+   "threshold": 0.19983227055264927,
+   "train_AP": 0.4659,
+   "gap_AP": 0.0349,
+   "cal_slope": 0.958,
+   "fit_s": 9.37,
+   "model_mb": 0.6
+  },
+  {
+   "candidate": "hgb_lr01_l15",
+   "simplicity_rank": 2,
+   "params": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 15,
+    "max_iter": 300
+   },
+   "val_AP": 0.4313,
+   "dAP_vs_best": 0.0036,
+   "interval": [
+    0.0022,
+    0.0051
+   ],
+   "in_S": false,
+   "val_Brier": 0.1528,
+   "F1": 0.4612,
+   "precision": 0.3578,
+   "recall": 0.6486,
+   "accuracy": 0.6662,
+   "threshold": 0.20081708390765016,
+   "train_AP": 0.4791,
+   "gap_AP": 0.0478,
+   "cal_slope": 0.93,
+   "fit_s": 9.09,
+   "model_mb": 0.6
+  },
+  {
+   "candidate": "hgb_baseline",
+   "simplicity_rank": 3,
+   "params": {},
+   "val_AP": 0.4324,
+   "dAP_vs_best": 0.0026,
+   "interval": [
+    0.0016,
+    0.0035
+   ],
+   "in_S": false,
+   "val_Brier": 0.1524,
+   "F1": 0.4629,
+   "precision": 0.3538,
+   "recall": 0.6693,
+   "accuracy": 0.6579,
+   "threshold": 0.20157559799121677,
+   "train_AP": 0.4731,
+   "gap_AP": 0.0406,
+   "cal_slope": 0.964,
+   "fit_s": 4.23,
+   "model_mb": 0.4
+  },
+  {
+   "candidate": "hgb_lr005_l31",
+   "simplicity_rank": 4,
+   "params": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "max_iter": 300
+   },
+   "val_AP": 0.435,
+   "dAP_vs_best": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "in_S": true,
+   "val_Brier": 0.1522,
+   "F1": 0.4627,
+   "precision": 0.3491,
+   "recall": 0.6857,
+   "accuracy": 0.6492,
+   "threshold": 0.19389356530932056,
+   "train_AP": 0.4817,
+   "gap_AP": 0.0467,
+   "cal_slope": 0.955,
+   "fit_s": 10.59,
+   "model_mb": 1.1
+  }
+ ]
+}

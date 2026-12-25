@@ -1,0 +1,133 @@
+{
+ "selected": "hgb",
+ "best_ap": "hgb",
+ "selection_table": [
+  {
+   "id": "lr",
+   "simplicity_rank": 1,
+   "order": 1,
+   "ap": 0.4014139119655309,
+   "delta": 0.033570094464067446,
+   "lo": 0.03031304946438506,
+   "hi": 0.03681396322171214,
+   "in_S": false
+  },
+  {
+   "id": "dt",
+   "simplicity_rank": 2,
+   "order": 2,
+   "ap": 0.39039017324041647,
+   "delta": 0.044593833189181864,
+   "lo": 0.04105230685180145,
+   "hi": 0.04797845196108684,
+   "in_S": false
+  },
+  {
+   "id": "rf",
+   "simplicity_rank": 3,
+   "order": 3,
+   "ap": 0.42698559232984923,
+   "delta": 0.007998414099749107,
+   "lo": 0.005992630123915277,
+   "hi": 0.009916351693180949,
+   "in_S": false
+  },
+  {
+   "id": "hgb",
+   "simplicity_rank": 4,
+   "order": 4,
+   "ap": 0.43498400642959834,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "in_S": true
+  }
+ ],
+ "rows": [
+  {
+   "family": "dummy",
+   "ap": 0.2203,
+   "roc_auc": 0.5,
+   "brier": 0.1721,
+   "f1": 0.361,
+   "precision": 0.2203,
+   "recall": 1.0,
+   "accuracy": 0.2203,
+   "cal_slope": null,
+   "ece": 0.0183,
+   "threshold": 0.2019,
+   "dAP": null,
+   "lo": null,
+   "hi": null,
+   "in_S": null
+  },
+  {
+   "family": "lr",
+   "ap": 0.4014,
+   "roc_auc": 0.6991,
+   "brier": 0.1574,
+   "f1": 0.4413,
+   "precision": 0.3201,
+   "recall": 0.7101,
+   "accuracy": 0.604,
+   "cal_slope": 0.8599537357528515,
+   "ece": 0.0363,
+   "threshold": 0.1575,
+   "dAP": 0.0336,
+   "lo": 0.0303,
+   "hi": 0.0368,
+   "in_S": false
+  },
+  {
+   "family": "dt",
+   "ap": 0.3904,
+   "roc_auc": 0.6918,
+   "brier": 0.1574,
+   "f1": 0.4413,
+   "precision": 0.3226,
+   "recall": 0.6982,
+   "accuracy": 0.6105,
+   "cal_slope": 0.8080037304883235,
+   "ece": 0.0204,
+   "threshold": 0.2,
+   "dAP": 0.0446,
+   "lo": 0.0411,
+   "hi": 0.048,
+   "in_S": false
+  },
+  {
+   "family": "rf",
+   "ap": 0.427,
+   "roc_auc": 0.7197,
+   "brier": 0.1534,
+   "f1": 0.4588,
+   "precision": 0.3445,
+   "recall": 0.6865,
+   "accuracy": 0.6433,
+   "cal_slope": 1.0382494658178147,
+   "ece": 0.0252,
+   "threshold": 0.1999,
+   "dAP": 0.008,
+   "lo": 0.006,
+   "hi": 0.0099,
+   "in_S": false
+  },
+  {
+   "family": "hgb",
+   "ap": 0.435,
+   "roc_auc": 0.7252,
+   "brier": 0.1522,
+   "f1": 0.4627,
+   "precision": 0.3491,
+   "recall": 0.6857,
+   "accuracy": 0.6492,
+   "cal_slope": 0.9547034298242004,
+   "ece": 0.0259,
+   "threshold": 0.1939,
+   "dAP": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "in_S": true
+  }
+ ]
+}

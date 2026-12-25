@@ -1,0 +1,8 @@
+{
+ "experiment_id": "E1_dummy_prior",
+ "family": "dummy",
+ "candidate_id": "dummy_prior",
+ "strategy": "S0",
+ "target": "y_raw",
+ "sampling": "natural"
+}

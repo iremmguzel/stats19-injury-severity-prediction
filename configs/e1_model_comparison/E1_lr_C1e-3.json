@@ -1,0 +1,8 @@
+{
+ "experiment_id": "E1_lr_C1e-3",
+ "family": "lr",
+ "candidate_id": "lr_C1e-3",
+ "strategy": "S0",
+ "target": "y_raw",
+ "sampling": "natural"
+}

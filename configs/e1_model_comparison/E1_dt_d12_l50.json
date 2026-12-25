@@ -1,0 +1,8 @@
+{
+ "experiment_id": "E1_dt_d12_l50",
+ "family": "dt",
+ "candidate_id": "dt_d12_l50",
+ "strategy": "S0",
+ "target": "y_raw",
+ "sampling": "natural"
+}

@@ -1,0 +1,21 @@
+{
+ "n_rows": 20000,
+ "n_collisions": 15736,
+ "pos_rate": 0.2199,
+ "R": 5,
+ "groups": 39,
+ "models": {
+  "hgb_S0": {
+   "model_sha256": "5082a4ef967eccaed830de502838bbf57020bd086fd82d680d87d45a25499c27",
+   "base_ap": 0.43907606861832854,
+   "seconds": 33.5
+  },
+  "hgb_S2": {
+   "model_sha256": "65cd56062e1a5f32e2b55287b896e39a007805475b3d67b0dc6f9c657ea74d78",
+   "base_ap": 0.45145451152511196,
+   "seconds": 32.9
+  }
+ },
+ "seconds_total": 87.1,
+ "perm_meta_sample_hash": "bcbd75ffba96f65870ddc30c9b7c9a4a3ea258ee195e83ee5071e5b3e423813c"
+}

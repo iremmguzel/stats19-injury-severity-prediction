@@ -1,0 +1,8 @@
+{
+ "experiment_id": "E1_hgb_lr005_l15",
+ "family": "hgb",
+ "candidate_id": "hgb_lr005_l15",
+ "strategy": "S0",
+ "target": "y_raw",
+ "sampling": "natural"
+}

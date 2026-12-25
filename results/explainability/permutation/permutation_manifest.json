@@ -1,0 +1,31 @@
+{
+ "n_rows": 20000,
+ "n_collisions": 15736,
+ "pos_rate": 0.2199,
+ "R": 5,
+ "groups": 39,
+ "models": {
+  "lr": {
+   "model_sha256": "974bf34300c49b674b75c715c359aa2e9b55a06ad9fb178c28d1575ca4783b45",
+   "base_ap": 0.4014262474526049,
+   "seconds": 10.8
+  },
+  "dt": {
+   "model_sha256": "f1807b2871cbabae18c63f0a2226964aefabebe126000969adb3d82c73a759de",
+   "base_ap": 0.39427229429931193,
+   "seconds": 9.8
+  },
+  "rf": {
+   "model_sha256": "f73417af36376d70e2b3015545c4cee8408a95fdf4b0214d48c24bc863ae037f",
+   "base_ap": 0.43102825845876674,
+   "seconds": 69.6
+  },
+  "hgb": {
+   "model_sha256": "5082a4ef967eccaed830de502838bbf57020bd086fd82d680d87d45a25499c27",
+   "base_ap": 0.43907606861832854,
+   "seconds": 38.3
+  }
+ },
+ "seconds_total": 147.5,
+ "perm_meta_sample_hash": "bcbd75ffba96f65870ddc30c9b7c9a4a3ea258ee195e83ee5071e5b3e423813c"
+}

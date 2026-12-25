@@ -1,0 +1,116 @@
+{
+ "best_ap": "rf_ord_l20",
+ "selected": "rf_ord_l20",
+ "rows": [
+  {
+   "candidate": "rf_ord_l50",
+   "simplicity_rank": 1,
+   "params": {
+    "n_estimators": 200,
+    "max_features": "sqrt",
+    "max_samples": 0.5,
+    "max_depth": null,
+    "min_samples_leaf": 50
+   },
+   "val_AP": 0.4233,
+   "dAP_vs_best": 0.0037,
+   "interval": [
+    0.0029,
+    0.0045
+   ],
+   "in_S": false,
+   "val_Brier": 0.154,
+   "F1": 0.455,
+   "precision": 0.3431,
+   "recall": 0.6754,
+   "accuracy": 0.6436,
+   "threshold": 0.20349477845266062,
+   "train_AP": 0.4857,
+   "gap_AP": 0.0624,
+   "cal_slope": 1.073,
+   "fit_s": 20.29,
+   "model_mb": 65.9
+  },
+  {
+   "candidate": "rf_ord_l20",
+   "simplicity_rank": 2,
+   "params": {
+    "n_estimators": 200,
+    "max_features": "sqrt",
+    "max_samples": 0.5,
+    "max_depth": null,
+    "min_samples_leaf": 20
+   },
+   "val_AP": 0.427,
+   "dAP_vs_best": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "in_S": true,
+   "val_Brier": 0.1534,
+   "F1": 0.4588,
+   "precision": 0.3445,
+   "recall": 0.6865,
+   "accuracy": 0.6433,
+   "threshold": 0.1998906023020579,
+   "train_AP": 0.5369,
+   "gap_AP": 0.11,
+   "cal_slope": 1.038,
+   "fit_s": 22.15,
+   "model_mb": 156.6
+  },
+  {
+   "candidate": "rf_oh_l20",
+   "simplicity_rank": 3,
+   "params": {
+    "n_estimators": 200,
+    "max_features": "sqrt",
+    "max_samples": 0.5,
+    "max_depth": null,
+    "min_samples_leaf": 20
+   },
+   "val_AP": 0.4234,
+   "dAP_vs_best": 0.0036,
+   "interval": [
+    0.0022,
+    0.0049
+   ],
+   "in_S": false,
+   "val_Brier": 0.1542,
+   "F1": 0.4552,
+   "precision": 0.3509,
+   "recall": 0.6477,
+   "accuracy": 0.6585,
+   "threshold": 0.21022752062575442,
+   "train_AP": 0.5048,
+   "gap_AP": 0.0814,
+   "cal_slope": 1.114,
+   "fit_s": 40.95,
+   "model_mb": 121.6
+  },
+  {
+   "candidate": "rf_baseline",
+   "simplicity_rank": 4,
+   "params": {},
+   "val_AP": 0.4098,
+   "dAP_vs_best": 0.0172,
+   "interval": [
+    0.0146,
+    0.0199
+   ],
+   "in_S": false,
+   "val_Brier": 0.1548,
+   "F1": 0.4501,
+   "precision": 0.3349,
+   "recall": 0.6859,
+   "accuracy": 0.6308,
+   "threshold": 0.20666666666666664,
+   "train_AP": 1.0,
+   "gap_AP": 0.5902,
+   "cal_slope": 0.795,
+   "fit_s": 23.55,
+   "model_mb": 192.1
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "experiment_id": "E1_rf_baseline",
+ "family": "rf",
+ "candidate_id": "rf_baseline",
+ "strategy": "S0",
+ "target": "y_raw",
+ "sampling": "natural"
+}
