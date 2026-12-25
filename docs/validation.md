@@ -29,7 +29,8 @@ the raw files or recalculate their checksums.
 Some of these comparisons were also repeated in a second environment with scikit-learn 1.8.0. The pinned version of
 this repository remains scikit-learn 1.9.1, the version of the recorded runs.
 
-**Intended behaviour changes.** For invalid inputs the rewritten code is stricter than the original. The logistic
+**Intended behaviour changes**<br>
+For invalid inputs the rewritten code is stricter than the original. The logistic
 regression summary checks every run-log record against its manifest; candidate selection reads predictions only from
 its own output folder and checks their identifiers and hashes; a run table with a different header is refused instead
 of being appended to; invalid entries of the code map are refused. The valid synthetic examples gave the same results. The
@@ -38,12 +39,12 @@ records described below remain.
 
 ## What has not been verified yet
 
-- **Real data.** The 2021-2025 pipeline of this code has not yet been run on the real files and compared value by value
+- **Real data:** The 2021-2025 pipeline of this code has not yet been run on the real files and compared value by value
   with the tables of the original study, and the recorded models have not been re-scored with this code. Until then,
   equivalence holds for the synthetic scope above.
-- **2026.** The final test is not run again. The 2026 metrics in `results/` are copied from the original records; they
+- **2026:** The final test is not run again. The 2026 metrics in `results/` are copied from the original records; they
   have not been recomputed from predictions.
-- **SHAP and PDP/ICE.** Their results are not included.
+- **SHAP and PDP/ICE:** Their results are not included.
 
 ## Test status
 

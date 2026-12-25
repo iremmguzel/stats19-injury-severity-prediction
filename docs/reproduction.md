@@ -217,10 +217,10 @@ What these steps read, and when:
   SHA-256 of the test table and of the model file. It then writes the access line to
   `runs/final_test/final_test_access.log`; only after that line is on disk does the model read the 2026 evaluation
   rows.
-- **One run per config and output folder.** The runner refuses a config that already has a line in the access log of
+- **One run per config and output folder:** The runner refuses a config that already has a line in the access log of
   its output folder (whatever the state of that run) and an `experiment_id` that already ran with another config. The
   rule is tied to the log of the output folder, not to the run root: keep one output folder per run root.
-- **E4 2026.** Each pair needs completed final-test runs of both arms under the same B and D and verified development
+- **E4 2026:** Each pair needs completed final-test runs of both arms under the same B and D and verified development
   evidence in B. Every analysis gets its own analysis id and output folder; the access line goes to
   `runs/e4/test_2026/e4_2026_access.log` before any 2026 value is read.
 - These outputs are a new reproduction run. They do not replace the recorded final test of the study, whose results

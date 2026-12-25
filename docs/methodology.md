@@ -82,7 +82,7 @@ bootstrap interval of AP(reference) - AP(candidate) contains zero; the simplest 
 chose the family (simplicity order: logistic regression, decision tree, random forest, HGB). It is a preference for
 simpler models, not a test of equivalence.
 
-**Main model.** HGB (`E1_hgb_lr005_l31`, strategy S0, natural class balance) was selected across families on 2024 and
+**Main model:** HGB (`E1_hgb_lr005_l31`, strategy S0, natural class balance) was selected across families on 2024 and
 fixed before the test data were opened. E2-E4 are sensitivity experiments around it.
 
 ## Evaluation

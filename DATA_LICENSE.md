@@ -21,16 +21,13 @@ https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 
 > Contains public sector information licensed under the Open Government Licence v3.0.
 
-- **No endorsement.** This is an independent research project. It is not affiliated with, endorsed by or
-  produced on behalf of the Department for Transport, and its results are not official statistics.
-- **No warranty.** Under the OGL the information is licensed "as is".
-- **Fields used.** The open dataset contains only the fields that DfT publishes. The models use 35 features taken or
-  derived from published columns (`hour` is derived from `time`). Dates, coordinates, LSOA codes and record identifiers
-  are not used as features.
-- **Provisional data.** The 2026 January-June files are unvalidated provisional data and may be revised by DfT.
-- **Severity adjustment.** The adjusted-severity probabilities (`*_adjusted_severity_*` columns) are DfT's statistical
-  adjustment for the change to injury-based reporting systems and should be read together with DfT's severity
-  adjustment guidance.
+| Topic | Note |
+|---|---|
+| **No endorsement** | This is an independent research project. It is not affiliated with, endorsed by or produced on behalf of the Department for Transport, and its results are not official statistics. |
+| **No warranty** | Under the OGL the information is licensed "as is". |
+| **Fields used** | The open dataset contains only the fields that DfT publishes. The models use 35 features taken or derived from published columns (`hour` is derived from `time`). Dates, coordinates, LSOA codes and record identifiers are not used as features. |
+| **Provisional data** | The 2026 January-June files are unvalidated provisional data and may be revised by DfT. |
+| **Severity adjustment** | The adjusted-severity probabilities (`*_adjusted_severity_*` columns) are DfT's statistical adjustment for the change to injury-based reporting systems and should be read together with DfT's severity adjustment guidance. |
 
 ## Data snapshot
 
