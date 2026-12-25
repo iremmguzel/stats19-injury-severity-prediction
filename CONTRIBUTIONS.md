@@ -66,3 +66,6 @@ the original study; the last section describes the preparation of this English r
 published result files and the release integrity checks. The study's algorithms, data splits, model settings and
 recorded results were kept; [docs/validation.md](docs/validation.md) describes how the release was checked against
 the original code.
+
+İrem Güzel also prepared the research walkthrough notebook and its plotting utilities, using the published results of
+the team's experiments.

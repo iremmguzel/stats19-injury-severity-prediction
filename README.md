@@ -4,6 +4,10 @@ How well can tabular machine learning models tell serious and fatal injuries fro
 police-reported road casualty data, and how much do the answers depend on the severity label, on how missing values
 are handled and on class balancing?
 
+**Explore the results.** The [research walkthrough](notebooks/01_research_walkthrough.ipynb) covers model selection,
+missing data, class balancing, calibration and performance on the 2026 holdout. The notebook runs directly from the
+published aggregate results, without raw data or trained models.
+
 - **Unit of observation:** one injured person (casualty) in a reported road collision, with the collision and vehicle
   attributes joined to it.
 - **Target:** KSI, killed or seriously injured (fatal or serious = 1, slight = 0), from the recorded police severity.
@@ -87,6 +91,7 @@ and importance is not causal.
 | `configs/` | one JSON file per training run (E1-E4) and the run plans |
 | `integrity/` | release integrity record of the 2026 final test: config hashes, frozen thresholds, E4 calibration, and SHA-256 values of the models, the E4 development predictions, the code and the raw data |
 | `results/` | recorded aggregate results of the study, in English ([`results/README.md`](results/README.md)) |
+| `notebooks/` | [research walkthrough](notebooks/01_research_walkthrough.ipynb) of the published results, its plotting module and its own `requirements.txt` |
 | `docs/` | [methodology](docs/methodology.md), [reproduction](docs/reproduction.md), [validation](docs/validation.md) |
 | `tests/` | synthetic tests and an optional comparison using local 2024 validation rows |
 
@@ -105,6 +110,31 @@ python -m pytest -q tests
 A clean checkout needs no study data. One optional test runs only when all five local development files are
 present. It uses 2024 validation rows and never reads 2026 observations. See the
 [test status](docs/validation.md#test-status).
+
+## Research walkthrough notebook
+
+**View.** The [notebook](notebooks/01_research_walkthrough.ipynb) is saved with its tables and charts, so it can be read on
+GitHub without installing anything.
+
+**Run.** Use Python 3.12 or 3.13 and a complete copy of the repository. From the repository root:
+
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate      Linux/macOS: source .venv/bin/activate
+pip install -r notebooks/requirements.txt
+```
+
+This is enough for the notebook, but not for the tests or the study pipeline. If you have already followed
+[Installation](#installation), activate that environment and run only the last command: both files pin the same versions
+of the analysis packages.
+
+Open the notebook in VS Code with Jupyter support, or in a Jupyter interface that you have installed separately, and
+select the Python environment above as the kernel. The requirements include the kernel, but no Jupyter interface. If a
+separately installed interface does not list the environment, activate it and run
+`python -m ipykernel install --user --name stats19`.
+
+The notebook reads aggregate files from `results/` and `integrity/`, recalculates some of the measures and draws the
+charts. It does not train models or repeat the experiments, and row-level predictions are not included.
 
 ## Reproduction
 
@@ -132,10 +162,11 @@ statistics. See [DATA_LICENSE.md](DATA_LICENSE.md).
 
 | Content | Licence |
 |---|---|
-| Source code and the other repository files: `src/`, `scripts/` (except `scripts/model_comparison/README.md`, which is documentation; see the next row), `tests/`, `configs/`, `integrity/`, `requirements.txt` and the repository settings | MIT License ([LICENSE](LICENSE)) |
-| Original results and documentation: `results/`, `docs/`, this README, `results/README.md`, `scripts/model_comparison/README.md`, [CONTRIBUTIONS.md](CONTRIBUTIONS.md) and [DATA_LICENSE.md](DATA_LICENSE.md) | CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)) |
+| Source code and the other repository files: `src/`, `scripts/` (except `scripts/model_comparison/README.md`, which is documentation; see the next row), `tests/`, `configs/`, `integrity/`, `requirements.txt`, `notebooks/plotting.py`, `notebooks/requirements.txt`, the Python code cells of `notebooks/01_research_walkthrough.ipynb` and the repository settings | MIT License ([LICENSE](LICENSE)) |
+| Original results and documentation: `results/`, `docs/`, this README, `results/README.md`, `scripts/model_comparison/README.md`, [CONTRIBUTIONS.md](CONTRIBUTIONS.md), [DATA_LICENSE.md](DATA_LICENSE.md), and the original text, charts, result tables and other analysis outputs in `notebooks/01_research_walkthrough.ipynb` | CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)) |
 | STATS19 data and the DfT data guide, and values reproduced from them | Open Government Licence v3.0, attribution kept ([DATA_LICENSE.md](DATA_LICENSE.md)) |
-| Third-party packages installed through `requirements.txt` | their own licences |
+| Third-party packages installed through `requirements.txt` or `notebooks/requirements.txt` | their own licences |
 
-The project licences do not cover the STATS19 data or other third-party content. The contributions of the three
+The notebook file contains both code and documentation, so no single licence applies to the whole file. The project
+licences do not cover the STATS19 data or other third-party content. The contributions of the three
 authors are described in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
