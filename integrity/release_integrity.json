@@ -1,0 +1,272 @@
+{
+ "schema": "stats19-release-integrity/1",
+ "final_test_scope": {
+  "6e6d68a371ec6eb6": {
+   "experiment_id": "E1_dummy_prior",
+   "config_path": "configs/e1_model_comparison/E1_dummy_prior.json",
+   "frozen_threshold": 0.2019482385684682,
+   "model_sha256": "61edbbc6bc502665d36e4ce2baf6d4fbecfde471551594a5c40cd77b9708fb6b"
+  },
+  "c8b8d7d4207fd8ba": {
+   "experiment_id": "E1_lr_baseline",
+   "config_path": "configs/e1_model_comparison/E1_lr_baseline.json",
+   "frozen_threshold": 0.15746457412084996,
+   "model_sha256": "974bf34300c49b674b75c715c359aa2e9b55a06ad9fb178c28d1575ca4783b45"
+  },
+  "956815039835c9ee": {
+   "experiment_id": "E1_dt_d8_l50",
+   "config_path": "configs/e1_model_comparison/E1_dt_d8_l50.json",
+   "frozen_threshold": 0.2,
+   "model_sha256": "f1807b2871cbabae18c63f0a2226964aefabebe126000969adb3d82c73a759de"
+  },
+  "dd4545285496f3aa": {
+   "experiment_id": "E1_rf_ord_l20",
+   "config_path": "configs/e1_model_comparison/E1_rf_ord_l20.json",
+   "frozen_threshold": 0.1998906023020579,
+   "model_sha256": "f73417af36376d70e2b3015545c4cee8408a95fdf4b0214d48c24bc863ae037f"
+  },
+  "6df4f96901cdf16f": {
+   "experiment_id": "E1_hgb_lr005_l31",
+   "config_path": "configs/e1_model_comparison/E1_hgb_lr005_l31.json",
+   "frozen_threshold": 0.19389356530932056,
+   "model_sha256": "5082a4ef967eccaed830de502838bbf57020bd086fd82d680d87d45a25499c27"
+  },
+  "d1c3e7c35759c60c": {
+   "experiment_id": "E2_hgb_S1",
+   "config_path": "configs/e2_missing_data/E2_hgb_S1.json",
+   "frozen_threshold": 0.21930796817499737,
+   "model_sha256": "73bfb3dc95e697c3911245de9dbd670d65b11c5f6044dc435466072e899941e6"
+  },
+  "443bd342125401d5": {
+   "experiment_id": "E2_hgb_S2",
+   "config_path": "configs/e2_missing_data/E2_hgb_S2.json",
+   "frozen_threshold": 0.21810970205059543,
+   "model_sha256": "65cd56062e1a5f32e2b55287b896e39a007805475b3d67b0dc6f9c657ea74d78"
+  },
+  "4635aea7c4a063ef": {
+   "experiment_id": "E3_hgb_undersample",
+   "config_path": "configs/e3_class_balancing/E3_hgb_undersample.json",
+   "frozen_threshold": 0.4877228248616368,
+   "model_sha256": "97ef5a90de821d62ee023fab603db07a7f4acd090f296e6c895b0e69ee0547bf"
+  },
+  "ce92c2e892bf6dbe": {
+   "experiment_id": "E3_hgb_class_weight",
+   "config_path": "configs/e3_class_balancing/E3_hgb_class_weight.json",
+   "frozen_threshold": 0.4889372193357177,
+   "model_sha256": "baca3ceb7972253cfceff3f17a76ea23e38bf6f626848323db0f98b347401f07"
+  },
+  "392440f618c0db82": {
+   "experiment_id": "E4_hgb_S2_soft",
+   "config_path": "configs/e4_label_sensitivity/E4_hgb_S2_soft.json",
+   "frozen_threshold": 0.2222024860374978,
+   "model_sha256": "9594383b025c77ccf428816844099e28889028d151196ebd1a2dfe7b0fe7f243"
+  },
+  "bb4809fd7f3c8291": {
+   "experiment_id": "E4C_hgb_S2_hard",
+   "config_path": "configs/e4_label_sensitivity/E4C_hgb_S2_hard.json",
+   "frozen_threshold": 0.22682322986798117,
+   "model_sha256": "194808d9cd5dacba99406efefb85040b2ab1ea8b6add3d03304042e0f6d5db59"
+  },
+  "eb999175c61b30f7": {
+   "experiment_id": "E4C_hgb_S2_soft",
+   "config_path": "configs/e4_label_sensitivity/E4C_hgb_S2_soft.json",
+   "frozen_threshold": 0.25310371023393546,
+   "model_sha256": "88a7634180edfd498f27763edc8dea9d1e05d665b7c9bacce749b2ba811cfbff"
+  }
+ },
+ "e4_calibration": {
+  "main": {
+   "hard_platt": {
+    "experiment_id": "E2_hgb_S2",
+    "a": 0.10773173684976434,
+    "b": 0.971138514266385,
+    "n": 101193,
+    "fit_population": "val/concordant_ibrs/y_raw",
+    "source_sha256": "45c19312215d8d653a62058e93fbcd4a0c89a40dae2f66ec26a461057a2d4d9b"
+   },
+   "soft_platt": {
+    "experiment_id": "E4_hgb_S2_soft",
+    "a": 0.017082470232729,
+    "b": 0.9569165860201402,
+    "n": 101193,
+    "fit_population": "val/concordant_ibrs/y_raw",
+    "source_sha256": "275aab2fe8926bf0a19057c5ed0da478b961e52a21fe774aa4fac30d3b4764b8"
+   },
+   "hard_intercept": {
+    "experiment_id": "E2_hgb_S2",
+    "a": 0.1425855953980675,
+    "b": 1.0,
+    "n": 101193,
+    "fit_population": "val/concordant_ibrs/y_raw",
+    "source_sha256": "45c19312215d8d653a62058e93fbcd4a0c89a40dae2f66ec26a461057a2d4d9b"
+   }
+  },
+  "met_excluded": {
+   "hard_platt": {
+    "experiment_id": "E4C_hgb_S2_hard",
+    "a": 0.035714909638399975,
+    "b": 0.9893518377397498,
+    "n": 101193,
+    "fit_population": "val/concordant_ibrs/y_raw",
+    "source_sha256": "12c4f54e637c87505e415113749ebe1ac6317d9d6eb9535e6988d7b30b62f924"
+   },
+   "soft_platt": {
+    "experiment_id": "E4C_hgb_S2_soft",
+    "a": -0.08364367919392783,
+    "b": 0.9799353806156669,
+    "n": 101193,
+    "fit_population": "val/concordant_ibrs/y_raw",
+    "source_sha256": "419faf97a27d6a7462b448fe9b6720bedc1f83699fdc44ca7204ca8e74c48b91"
+   },
+   "hard_intercept": {
+    "experiment_id": "E4C_hgb_S2_hard",
+    "a": 0.04787046237687069,
+    "b": 1.0,
+    "n": 101193,
+    "fit_population": "val/concordant_ibrs/y_raw",
+    "source_sha256": "12c4f54e637c87505e415113749ebe1ac6317d9d6eb9535e6988d7b30b62f924"
+   }
+  }
+ },
+ "e4_development_inputs": {
+  "E2_hgb_S2": {
+   "status": "verified",
+   "dev_model_sha256": "65cd56062e1a5f32e2b55287b896e39a007805475b3d67b0dc6f9c657ea74d78",
+   "dev_preds_sha256": "45c19312215d8d653a62058e93fbcd4a0c89a40dae2f66ec26a461057a2d4d9b"
+  },
+  "E4_hgb_S2_soft": {
+   "status": "verified",
+   "dev_model_sha256": "9594383b025c77ccf428816844099e28889028d151196ebd1a2dfe7b0fe7f243",
+   "dev_preds_sha256": "275aab2fe8926bf0a19057c5ed0da478b961e52a21fe774aa4fac30d3b4764b8"
+  },
+  "E4C_hgb_S2_hard": {
+   "status": "verified",
+   "dev_model_sha256": "194808d9cd5dacba99406efefb85040b2ab1ea8b6add3d03304042e0f6d5db59",
+   "dev_preds_sha256": "12c4f54e637c87505e415113749ebe1ac6317d9d6eb9535e6988d7b30b62f924"
+  },
+  "E4C_hgb_S2_soft": {
+   "status": "verified",
+   "dev_model_sha256": "88a7634180edfd498f27763edc8dea9d1e05d665b7c9bacce749b2ba811cfbff",
+   "dev_preds_sha256": "419faf97a27d6a7462b448fe9b6720bedc1f83699fdc44ca7204ca8e74c48b91"
+  }
+ },
+ "code_sha256": {
+  "scripts/feature_selection/code_map_and_feature_evidence.py": "54149517cbff76fe2ea23c368bd211a4c55f214f06db641c55b644af2b15623d",
+  "src/calibration/recalibration.py": "85aab918a8c5f911859ca0d361d38bdb50ba7bbc54d03b24766f1666a63df2d9",
+  "src/config.py": "e3fb53295c4190be32893327a8bd953b8c894b14edf14364e6af80b2b9413196",
+  "src/data/join_stats19_tables.py": "64d78d63895266ba44d76b45ff32ce6ee7eca4a8ea15cd31395df1949d1f50c8",
+  "src/data/preprocessing.py": "f79e040bee1cc70a04f74c6d1cfba2d42a874e5459814065b10f72f865d26bfb",
+  "src/evaluation/bootstrap.py": "74fd27538e7e2d1927dc08d967ca2bd944d5dd7d00430cb44aa3244ede0425df",
+  "src/evaluation/metrics.py": "bbee582382fef126fe67f9864e9cbbbf48ac198c59aec99a2ee86544fd22ab6f",
+  "src/final_test/access.py": "7cbd2bd2945c4b9014abcd5790607124859daf47f195e1bb698fc3fd68f11537",
+  "src/final_test/build_base_table_2026.py": "84d160218dfa6031faa5939d85b29747dd42af2d477f59ab3f0dfa09ace5708c",
+  "src/final_test/build_test_labels_2026.py": "d1d51b85027b8e0019549c8dd3c353e17dbcc27ad30521495617024d14ae3c2d",
+  "src/final_test/build_test_table_2026.py": "fef2cf7329b7b3796768cb2785a8eac51f4bf5492abab18aeb80375255536a5d",
+  "src/final_test/derivation.py": "4b8968731caa490080a029899e3979fb8291c40b95920ca54abdcbd11a253802",
+  "src/final_test/filter_invalid_severity_2026.py": "5336e225d2c18426da4ace8fbbd307dfa04c0298a7375df5e97031613af8d93f",
+  "src/final_test/integrity.py": "936963ee1832cb57e2af5367ba08f8fdc7dce6ed7c0e369c2d49b83843ea92ec",
+  "src/final_test/setup.py": "8d7b4dde76cdf16f763973f5e7cdc6bf4b289747a728a68e5292bf5f0988eb2f",
+  "src/label_sensitivity/analysis.py": "fac97200686bdbc32030c23f32040251b58d063a805edbdc8318356d8bf23da2",
+  "src/label_sensitivity/final_test.py": "6dbaf4f3ad048782273d9ad79a31632d2894c050fd5e393fce3a912ea4264856",
+  "src/label_sensitivity/populations.py": "2d618ee7535a55d82db3dce1e53ff0ee63c1de27655cf32bee840fbc18ffca32",
+  "src/labels/ibrs_flag_audit.py": "1098abf22da0ab4eeb78b2051d7a1ed771686be2f0babbcef981146d647f0848",
+  "src/labels/soft_target.py": "72d1859c7e649f670264053f2ea485e103690e6adbebf1f169a95536d61061e8",
+  "src/labels/target_cohort_split.py": "b5c7e61b04339799ff1976f3e3491fb0a883480e0bd2afe1904e4efee51152c3",
+  "src/runner.py": "273863a922dd469f3f9a1f9a1aa298cdc954d6c044ac90dfb17cc9aac2783ca3"
+ },
+ "inputs": {
+  "data_guide": "51b08606ef3dad1ae5d4c8726241b022fc8e4bbdc910ef0e5cc2fb92b054fc12",
+  "raw_dev": {
+   "2021-2024/dft-road-casualty-statistics-collision-2021.csv": "e729a3276859120261c616cbc0ac4ac7be034a608895928c41c765b3e3749ba9",
+   "2021-2024/dft-road-casualty-statistics-collision-2022.csv": "b0a704f7826f53774472254cf0dd5c0d2ec3fef006622a10a2a15f31571d4e7a",
+   "2021-2024/dft-road-casualty-statistics-collision-2023.csv": "0c01d4194b4e4c5e1b242a43c633bc30e22cf16e8becca698e63a37f71410cfa",
+   "2021-2024/dft-road-casualty-statistics-collision-2024.csv": "32a78f4662e309160f37b1ea2b82017e85e07b62a022d680da7140e88706a17c",
+   "dft-road-casualty-statistics-collision-2025.csv": "e699c19bdb82e47e449b6f3381ac87631865f6a31cef118c9955ba80ca870e2b",
+   "2021-2024/dft-road-casualty-statistics-vehicle-2021.csv": "80d3c8eea4547d9014ef3ce7698ae0942907aafefd8576f614c05fc9777f6d13",
+   "2021-2024/dft-road-casualty-statistics-vehicle-2022.csv": "2f6a33fd31e8f399857b837b68b4426a6ad1dd3a0160c027cebb9de8ea37da0e",
+   "2021-2024/dft-road-casualty-statistics-vehicle-2023.csv": "9beafb1831cc611bcc0337eddaeb8b1cbdf03440df3be12d187ef34174c9ff3e",
+   "2021-2024/dft-road-casualty-statistics-vehicle-2024.csv": "1a60f65f07a44454bc03c63b35d6741f41c9dfbb05a26753406aef8bff4ae6cd",
+   "dft-road-casualty-statistics-vehicle-2025.csv": "323d74993d9f434f62ec1d44e88c39194b5bcd45aec5798cedae5d969444128c",
+   "2021-2024/dft-road-casualty-statistics-casualty-2021.csv": "272c04fae888c1b09447e55db211c9af43a003a42cd27b184405bcdde13e4df0",
+   "2021-2024/dft-road-casualty-statistics-casualty-2022.csv": "8f89af8529bbbc7fe92ea65b7e5a2773e0b7f4d4d5ae903338dbd69499900730",
+   "2021-2024/dft-road-casualty-statistics-casualty-2023.csv": "83e509384d877535bcd566772d029a1408568114fe51a5ed66c89b677b94a46e",
+   "2021-2024/dft-road-casualty-statistics-casualty-2024.csv": "838aad605a6ac638973f09248ef3a730dbd1de30ac8fc79dfd536e7d4a47b0f8",
+   "dft-road-casualty-statistics-casualty-2025.csv": "b343039991f63f526bbcac0a5e6102e3a6e4c0b65d077e3ae37dbd53d1a7319a"
+  },
+  "raw_2026": {
+   "dft-road-casualty-statistics-collision-provisional-2026.csv": "213dd6778d87fabae4c51c135d5eb646e4e1dc522d5a031b90bcba0a79f7aee0",
+   "dft-road-casualty-statistics-vehicle-provisional-2026.csv": "184f9ed634c9d55b9c9f37ca360023fc3a8cdb4a6d2ebdcf2bdfabbd03999670",
+   "dft-road-casualty-statistics-casualty-provisional-2026.csv": "3d8b825724c7e529ede5596193b1585c5a7b58e29a19b79ea32afc70463b2306"
+  }
+ },
+ "derived_files": {
+  "code_map": {
+   "status": "computed_in_reproduction"
+  },
+  "dev_base_table": {
+   "status": "computed_in_reproduction"
+  },
+  "dev_labels": {
+   "status": "computed_in_reproduction"
+  },
+  "dev_analytic_table": {
+   "status": "computed_in_reproduction"
+  },
+  "dev_feature_manifest": {
+   "status": "computed_in_reproduction"
+  },
+  "dev_canonical_populations": {
+   "status": "computed_in_reproduction"
+  },
+  "test_base_table": {
+   "status": "computed_in_reproduction"
+  },
+  "test_base_table_filtered": {
+   "status": "computed_in_reproduction"
+  },
+  "test_labels": {
+   "status": "computed_in_reproduction"
+  },
+  "test_canonical": {
+   "status": "computed_in_reproduction"
+  },
+  "test_table": {
+   "status": "computed_in_reproduction"
+  },
+  "test_bootstrap_npz": {
+   "status": "computed_in_reproduction"
+  },
+  "test_bootstrap_meta": {
+   "status": "computed_in_reproduction"
+  }
+ },
+ "dev_counts": {
+  "rows": 652821,
+  "by_split": {
+   "train": 396666,
+   "val": 128272,
+   "seen_2025": 127883
+  },
+  "by_split_cohort": {
+   "train": {
+    "concordant_ibrs": 214112,
+    "concordant_non_ibrs": 83557,
+    "discordant": 98997
+   },
+   "val": {
+    "concordant_ibrs": 101193,
+    "concordant_non_ibrs": 21616,
+    "discordant": 5463
+   },
+   "seen_2025": {
+    "concordant_ibrs": 110093,
+    "concordant_non_ibrs": 11380,
+    "discordant": 6410
+   }
+  }
+ },
+ "bootstrap_2026": {
+  "B": 1000,
+  "seed": 20261128
+ }
+}
